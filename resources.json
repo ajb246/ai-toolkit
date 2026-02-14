@@ -1,0 +1,16 @@
+{
+    "resources": [
+        {
+            "title": "Prompt Engineering Guide",
+            "description": "Learn how to get the best outputs from LLMs.",
+            "link": "https://www.promptingguide.ai/",
+            "type": "Documentation"
+        },
+        {
+            "title": "AI Safety Research",
+            "description": "Latest papers on AI alignment and safety.",
+            "link": "https://arxiv.org",
+            "type": "Research"
+        }
+    ]
+}

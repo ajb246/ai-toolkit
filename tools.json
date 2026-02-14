@@ -1,0 +1,41 @@
+{
+    "categories": [
+        {
+            "name": "Large Language Models",
+            "tools": [
+                {
+                    "name": "ChatGPT",
+                    "description": "OpenAI's conversational agent.",
+                    "link": "https://chat.openai.com",
+                    "tags": [
+                        "Chat",
+                        "General"
+                    ]
+                },
+                {
+                    "name": "Claude",
+                    "description": "Anthropic's helpful and harmless assistant.",
+                    "link": "https://claude.ai",
+                    "tags": [
+                        "Chat",
+                        "Context Window"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Image Generation",
+            "tools": [
+                {
+                    "name": "Midjourney",
+                    "description": "High-fidelity artistic image generation.",
+                    "link": "https://midjourney.com",
+                    "tags": [
+                        "Art",
+                        "Discord"
+                    ]
+                }
+            ]
+        }
+    ]
+}
