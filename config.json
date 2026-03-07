@@ -3,5 +3,29 @@
   "hero_text": "Curated AI Tools & Resources",
   "sub_text": "An AI-managed repository of the best tools for modern workflows.",
   "owner": "AI Enthusiast",
-  "contact_link": "mailto:contact@example.com"
+  "contact_link": "mailto:contact@example.com",
+  "blog": {
+    "articles": [
+      {
+        "title": "October 2023 AI Developments",
+        "content": "An overview of key AI developments from October 2023, including breakthroughs in machine learning and new AI applications.",
+        "link": "https://example.com/october-2023-ai-developments",
+        "tags": [
+          "AI",
+          "Technology",
+          "Innovation"
+        ]
+      },
+      {
+        "title": "The Impact of Generative AI on Industries",
+        "content": "How generative AI is transforming various sectors including entertainment, finance, and healthcare.",
+        "link": "https://example.com/generative-ai-impact",
+        "tags": [
+          "Generative AI",
+          "Industry",
+          "Transformation"
+        ]
+      }
+    ]
+  }
 }
